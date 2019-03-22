@@ -17,7 +17,9 @@ I want to know if I am reinventing the wheel.
 - https://gitlab.com/eloistree/2018_09_18_Module_MouseUtility
 - https://gitlab.com/eloistree/2018_09_02_KillTheKeyboard
 - https://gitlab.com/eloistree/2018_08_30_Module_FingersBoard
+-https://github.com/EloiStree/HelloTapWithUs/wiki/TapMap
 - https://github.com/SpeechlessVoice
   - https://github.com/SpeechlessVoice/SpeechlessVoiceUniversal
   - https://github.com/SpeechlessVoice/SpeechlessVoiceAPI
   - https://github.com/SpeechlessVoice/OpenAndTapToolbox
+  - https://github.com/SpeechlessVoice/OpenAndTapToolbox/wiki/HaHaTap_0HGameJam
